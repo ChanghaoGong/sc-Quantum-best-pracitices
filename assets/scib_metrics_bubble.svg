@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1430" height="390" viewBox="0 0 1430 390">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#26343c}.title{font-size:22px;font-weight:700}.sub{font-size:12px;fill:#64747c}.lab{font-size:12px}.val{font-size:10px;font-weight:600;fill:#fff}.group{font-size:13px;font-weight:600}</style>
+<text class="title" x="24" y="34">scIB metrics comparison</text>
+<text class="sub" x="24" y="57">Bubble area shows relative score within each metric; labels show raw values.</text>
+<text class="group" x="448.1" y="115" text-anchor="middle" fill="#168b86">Bio conservation</text>
+<line x1="221.8" x2="674.3" y1="124" y2="124" stroke="#168b86" stroke-width="2"/>
+<text class="group" x="904.2" y="115" text-anchor="middle" fill="#dc7834">Batch correction</text>
+<line x1="678.0" x2="1130.5" y1="124" y2="124" stroke="#dc7834" stroke-width="2"/>
+<text class="group" x="1269.2" y="115" text-anchor="middle" fill="#687782">Aggregate score</text>
+<line x1="1134.1" x2="1404.2" y1="124" y2="124" stroke="#687782" stroke-width="2"/>
+<text class="lab" x="204" y="209" text-anchor="end">qbmvae</text>
+<circle cx="265.6" cy="205" r="20.0" fill="#168b86" opacity="0.9"/>
+<text class="val" x="265.6" y="208" text-anchor="middle">0.58</text>
+<circle cx="356.8" cy="205" r="20.0" fill="#168b86" opacity="0.9"/>
+<text class="val" x="356.8" y="208" text-anchor="middle">0.57</text>
+<circle cx="448.1" cy="205" r="20.0" fill="#168b86" opacity="0.9"/>
+<text class="val" x="448.1" y="208" text-anchor="middle">0.52</text>
+<circle cx="539.3" cy="205" r="20.0" fill="#168b86" opacity="0.9"/>
+<text class="val" x="539.3" y="208" text-anchor="middle">0.58</text>
+<circle cx="630.5" cy="205" r="20.0" fill="#168b86" opacity="0.9"/>
+<text class="val" x="630.5" y="208" text-anchor="middle">1.00</text>
+<circle cx="721.8" cy="205" r="9.0" fill="#dc7834" opacity="0.9"/>
+<text class="val" x="721.8" y="208" text-anchor="middle">0.85</text>
+<circle cx="813.0" cy="205" r="20.0" fill="#dc7834" opacity="0.9"/>
+<text class="val" x="813.0" y="208" text-anchor="middle">0.73</text>
+<circle cx="904.2" cy="205" r="20.0" fill="#dc7834" opacity="0.9"/>
+<text class="val" x="904.2" y="208" text-anchor="middle">0.53</text>
+<circle cx="995.5" cy="205" r="20.0" fill="#dc7834" opacity="0.9"/>
+<text class="val" x="995.5" y="208" text-anchor="middle">0.74</text>
+<circle cx="1086.7" cy="205" r="9.0" fill="#dc7834" opacity="0.9"/>
+<text class="val" x="1086.7" y="208" text-anchor="middle">0.08</text>
+<circle cx="1177.9" cy="205" r="9.0" fill="#687782" opacity="0.9"/>
+<text class="val" x="1177.9" y="208" text-anchor="middle">0.59</text>
+<circle cx="1269.2" cy="205" r="20.0" fill="#687782" opacity="0.9"/>
+<text class="val" x="1269.2" y="208" text-anchor="middle">0.65</text>
+<circle cx="1360.4" cy="205" r="20.0" fill="#687782" opacity="0.9"/>
+<text class="val" x="1360.4" y="208" text-anchor="middle">0.62</text>
+<text class="lab" x="204" y="279" text-anchor="end">scvi</text>
+<circle cx="265.6" cy="275" r="9.0" fill="#168b86" opacity="0.9"/>
+<text class="val" x="265.6" y="278" text-anchor="middle">0.54</text>
+<circle cx="356.8" cy="275" r="9.0" fill="#168b86" opacity="0.9"/>
+<text class="val" x="356.8" y="278" text-anchor="middle">0.53</text>
+<circle cx="448.1" cy="275" r="9.0" fill="#168b86" opacity="0.9"/>
+<text class="val" x="448.1" y="278" text-anchor="middle">0.39</text>
+<circle cx="539.3" cy="275" r="9.0" fill="#168b86" opacity="0.9"/>
+<text class="val" x="539.3" y="278" text-anchor="middle">0.54</text>
+<circle cx="630.5" cy="275" r="9.0" fill="#168b86" opacity="0.9"/>
+<text class="val" x="630.5" y="278" text-anchor="middle">0.99</text>
+<circle cx="721.8" cy="275" r="20.0" fill="#dc7834" opacity="0.9"/>
+<text class="val" x="721.8" y="278" text-anchor="middle">0.92</text>
+<circle cx="813.0" cy="275" r="9.0" fill="#dc7834" opacity="0.9"/>
+<text class="val" x="813.0" y="278" text-anchor="middle">0.67</text>
+<circle cx="904.2" cy="275" r="9.0" fill="#dc7834" opacity="0.9"/>
+<text class="val" x="904.2" y="278" text-anchor="middle">0.43</text>
+<circle cx="995.5" cy="275" r="9.0" fill="#dc7834" opacity="0.9"/>
+<text class="val" x="995.5" y="278" text-anchor="middle">0.69</text>
+<circle cx="1086.7" cy="275" r="20.0" fill="#dc7834" opacity="0.9"/>
+<text class="val" x="1086.7" y="278" text-anchor="middle">0.35</text>
+<circle cx="1177.9" cy="275" r="20.0" fill="#687782" opacity="0.9"/>
+<text class="val" x="1177.9" y="278" text-anchor="middle">0.61</text>
+<circle cx="1269.2" cy="275" r="9.0" fill="#687782" opacity="0.9"/>
+<text class="val" x="1269.2" y="278" text-anchor="middle">0.60</text>
+<circle cx="1360.4" cy="275" r="9.0" fill="#687782" opacity="0.9"/>
+<text class="val" x="1360.4" y="278" text-anchor="middle">0.60</text>
+<text class="lab" transform="translate(265.6,368) rotate(-48)" text-anchor="start">Isolated labels</text>
+<text class="lab" transform="translate(356.8,368) rotate(-48)" text-anchor="start">KMeans NMI</text>
+<text class="lab" transform="translate(448.1,368) rotate(-48)" text-anchor="start">KMeans ARI</text>
+<text class="lab" transform="translate(539.3,368) rotate(-48)" text-anchor="start">Silhouette label</text>
+<text class="lab" transform="translate(630.5,368) rotate(-48)" text-anchor="start">cLISI</text>
+<text class="lab" transform="translate(721.8,368) rotate(-48)" text-anchor="start">BRAS</text>
+<text class="lab" transform="translate(813.0,368) rotate(-48)" text-anchor="start">iLISI</text>
+<text class="lab" transform="translate(904.2,368) rotate(-48)" text-anchor="start">KBET</text>
+<text class="lab" transform="translate(995.5,368) rotate(-48)" text-anchor="start">Graph connectivity</text>
+<text class="lab" transform="translate(1086.7,368) rotate(-48)" text-anchor="start">PCR comparison</text>
+<text class="lab" transform="translate(1177.9,368) rotate(-48)" text-anchor="start">Batch correction</text>
+<text class="lab" transform="translate(1269.2,368) rotate(-48)" text-anchor="start">Bio conservation</text>
+<text class="lab" transform="translate(1360.4,368) rotate(-48)" text-anchor="start">Total</text>
+</svg>
